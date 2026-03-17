@@ -1,7 +1,7 @@
 # --- 项目路径配置 ---
 TARGET := target/riscv64gc-unknown-none-elf/release/os
 BINARY := $(TARGET).bin
-SBI    := ../rCore-Tutorial-v3/bootloader/rustsbi-qemu.bin
+SBI    := ..//bootloader/rustsbi-qemu.bin
 
 # --- 工具链配置 ---
 OBJCOPY := rust-objcopy --strip-all
